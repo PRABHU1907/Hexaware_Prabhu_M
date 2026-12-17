@@ -113,25 +113,19 @@ static void loadOrders(String filename) {
     }
 
     public static void main(String[] args) {
-        System.out.println("================================");
         System.out.println("     RETAIL ORDER DESK SYSTEM");
-        System.out.println("================================");
         loadOrders("orders.csv");
         if (orders.isEmpty()) {
             System.out.println("Please provide valid order data.");
             return;
         }
         task1();
-        System.out.println("\n================================");
-        System.out.println("       TASK 1 COMPLETED");
-        System.out.println("================================");
+       
     }
 }
 
 Output:
-================================
      RETAIL ORDER DESK SYSTEM
-================================
 Orders loaded: 8
 
 ===== TASK 1: SEARCHING =====
@@ -142,9 +136,6 @@ Binary Search Time: 12800 ns
 Linear Search Complexity: O(n)
 Binary Search Complexity: O(log n)
 
-================================
-       TASK 1 COMPLETED
-================================
 
 
 
@@ -291,23 +282,18 @@ public class Day1Task2 {
     }
 
     public static void main(String[] args) {
-        System.out.println("================================");
         System.out.println("     RETAIL ORDER DESK SYSTEM");
-        System.out.println("================================");
         loadOrders("orders.csv");
         task2();
 
-        System.out.println("\n================================");
-        System.out.println("       TASK 2 COMPLETED");
-        System.out.println("================================");
+       
     }
 }
 
 
 Output:
-================================
+
      RETAIL ORDER DESK SYSTEM
-================================
 Orders loaded: 8
 
 ===== TASK 2: SORTING =====
@@ -326,9 +312,6 @@ Bubble Sort: O(n^2)
 Merge Sort: O(n log n)
 Built-in Sort: O(n log n) guaranteed
 
-================================
-       TASK 2 COMPLETED
-================================
 
 
 
@@ -412,26 +395,20 @@ public class Day1Task3 {
         System.out.println("Space Complexity: O(n)");
     }
     public static void main(String[] args) {
-        System.out.println("================================");
         System.out.println("     RETAIL ORDER DESK SYSTEM");
-        System.out.println("================================");
         loadOrders("orders.csv");
         if (orders.isEmpty()) {
             System.out.println("Please provide valid order data.");
             return;
         }
         task3();
-        System.out.println("\n================================");
-        System.out.println("       TASK 3 COMPLETED");
-        System.out.println("================================");
+        
     }
 }
 
 
 Output:
-================================
      RETAIL ORDER DESK SYSTEM
-================================
 Orders loaded: 8
 
 ===== TASK 3: DUPLICATES =====
@@ -441,9 +418,7 @@ C102|500|2026-12-17T09:11
 Time Complexity: O(n) expected
 Space Complexity: O(n)
 
-================================
-       TASK 3 COMPLETED
-================================
+
 
 
 
@@ -598,26 +573,20 @@ public class Day1Task4 {
     }
 
     public static void main(String[] args) {
-        System.out.println("================================");
         System.out.println("     RETAIL ORDER DESK SYSTEM");
-        System.out.println("================================");
         loadOrders("orders.csv");
         if (orders.isEmpty()) {
             System.out.println("Please provide valid order data.");
             return;
         }
         task4();
-        System.out.println("\n================================");
-        System.out.println("       TASK 4 COMPLETED");
-        System.out.println("================================");
+       
     }
 }
 
 
 Output:
-================================
      RETAIL ORDER DESK SYSTEM
-================================
 Orders loaded: 8
 
 ===== TASK 4: STACK AND QUEUE =====
@@ -638,9 +607,6 @@ Dispatching: 1008
 Stack Push/Pop: O(1)
 Queue Enqueue/Dequeue: O(1)
 
-================================
-       TASK 4 COMPLETED
-================================
 
 
 
@@ -732,9 +698,7 @@ public class Day1Task5 {
         System.out.println("DP Space Complexity: O(amount)");
     }
     public static void main(String[] args) {
-        System.out.println("================================");
         System.out.println("     RETAIL ORDER DESK SYSTEM");
-        System.out.println("================================");
         int ordersLoaded = loadOrders("orders.csv");
         System.out.println("Orders loaded: " + ordersLoaded);
         if (ordersLoaded == 0) {
@@ -742,17 +706,13 @@ public class Day1Task5 {
             return;
         }
         task5();
-        System.out.println("\n================================");
-        System.out.println("       TASK 5 COMPLETED");
-        System.out.println("================================");
+       
     }
 }
 
 
 Output:
-================================
      RETAIL ORDER DESK SYSTEM
-================================
 Orders loaded: 8
 
 ===== TASK 5: GREEDY AND DP =====
@@ -765,6 +725,3 @@ Greedy Complexity: O(amount * coins)
 DP Complexity: O(amount * coins)
 DP Space Complexity: O(amount)
 
-================================
-       TASK 5 COMPLETED
-================================
